@@ -2,6 +2,8 @@
 
 As an architect turned Python backend developer, I have always been fascinated by the question of how we shape our world, and how our world shapes us.
 
+This is for a demonstration.
+
 Likewise, coding offers a different method to questioning, understanding and shaping the age we live in. I feel eager to apply my learnings from the past year to various problems, not through the rise and fall of constructed matter but through the very real impact of the digital on our world.
 
 # Featured Projects:
